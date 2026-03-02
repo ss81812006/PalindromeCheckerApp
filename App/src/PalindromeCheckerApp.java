@@ -13,6 +13,7 @@ public class PalindromeChecker {
             reversed += word.charAt(i);
         }
 
+
         // Check if original and reversed strings are equal
         if (word.equals(reversed)) {
             System.out.println(word + " is a palindrome.");
