@@ -1,14 +1,24 @@
-public class PalindromeCheckerApp {
+public class PalindromeChecker {
 
     public static void main(String[] args) {
 
-        System.out.println("=================================");
-        System.out.println("      PALINDROME CHECKER APP     ");
-        System.out.println("=================================");
-        System.out.println("Version: 1.0");
-        System.out.println("Developed for Data Structure Learning");
-        System.out.println("=================================");
+        // Hardcoded string (String literal)
+        String word = "madam";
 
-        // Program continues to next use case
+        // Variable to store reversed string
+        String reversed = "";
+
+        // Reverse the string using a loop
+        for (int i = word.length() - 1; i >= 0; i--) {
+            reversed += word.charAt(i);
+        }
+
+
+        // Check if original and reversed strings are equal
+        if (word.equals(reversed)) {
+            System.out.println(word + " is a palindrome.");
+        } else {
+            System.out.println(word + " is not a palindrome.");
+        }
     }
 }
